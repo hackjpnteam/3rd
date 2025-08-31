@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>レストラン予約サイト - 美食の館</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-50">
+    <!-- ナビゲーション -->
+    <nav class="bg-white shadow-lg sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-2 sm:px-4">
+            <div class="flex justify-between items-center py-3 md:py-4">
+                <div class="flex items-center">
+                    <span class="text-base sm:text-xl md:text-2xl font-bold text-gray-800">美食の館</span>
+                </div>
+                <!-- メニュー（アイコンボタン） -->
+                <div class="flex space-x-4 md:space-x-6">
+                    <a href="#home" class="flex items-center text-gray-700 hover:text-blue-600 transition-colors p-2 rounded-lg hover:bg-gray-100">
+                        <svg class="w-5 h-5 md:w-6 md:h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-6 0a1 1 0 001-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 001 1m-6 0h6"></path>
+                        </svg>
+                        <span class="hidden md:block ml-2">ホーム</span>
+                    </a>
+                    <a href="#menu" class="flex items-center text-gray-700 hover:text-blue-600 transition-colors p-2 rounded-lg hover:bg-gray-100">
+                        <svg class="w-5 h-5 md:w-6 md:h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253"></path>
+                        </svg>
+                        <span class="hidden md:block ml-2">メニュー</span>
+                    </a>
+                    <a href="#reservation" class="flex items-center text-gray-700 hover:text-blue-600 transition-colors p-2 rounded-lg hover:bg-gray-100">
+                        <svg class="w-5 h-5 md:w-6 md:h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"></path>
+                        </svg>
+                        <span class="hidden md:block ml-2">予約</span>
+                    </a>
+                    <a href="#access" class="flex items-center text-gray-700 hover:text-blue-600 transition-colors p-2 rounded-lg hover:bg-gray-100">
+                        <svg class="w-5 h-5 md:w-6 md:h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"></path>
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"></path>
+                        </svg>
+                        <span class="hidden md:block ml-2">アクセス</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- ヒーローセクション -->
+    <section id="home" class="relative h-64 md:h-96 bg-cover bg-center" style="background-image: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('https://images.unsplash.com/photo-1544025162-d76694265947?w=1600&h=800&fit=crop&q=80');">
+        <div class="absolute inset-0 flex items-center justify-center">
+            <div class="text-center text-white px-4">
+                <h1 class="text-3xl md:text-5xl font-bold mb-4">極上の料理体験を</h1>
+                <p class="text-base md:text-xl mb-6 md:mb-8">新鮮な食材と伝統の技が織りなす至福のひととき</p>
+                <button onclick="scrollToReservation()" class="bg-red-600 hover:bg-red-700 text-white font-bold py-2 px-6 md:py-3 md:px-8 rounded-full transition duration-300">
+                    今すぐ予約
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- メニューセクション -->
+    <section id="menu" class="py-12 md:py-16 bg-white">
+        <div class="max-w-7xl mx-auto px-4">
+            <h2 class="text-2xl md:text-3xl font-bold text-center mb-8 md:mb-12">おすすめメニュー</h2>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="bg-gray-50 rounded-lg shadow-md overflow-hidden">
+                    <img src="https://images.unsplash.com/photo-1579871494447-9811cf80d66c?w=400&h=300&fit=crop&q=80" alt="季節の会席コース" class="h-48 w-full object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-semibold mb-2">季節の会席コース</h3>
+                        <p class="text-gray-600 mb-4">旬の食材を使用した本格会席料理</p>
+                        <p class="text-2xl font-bold text-red-600 mb-4">¥8,000</p>
+                        <a href="kaiseki.html" class="w-full block text-center bg-gradient-to-r from-blue-600 to-blue-700 hover:from-blue-700 hover:to-blue-800 text-white font-bold py-3 px-6 rounded-lg transition duration-300 transform hover:scale-105">
+                            詳細を見る →
+                        </a>
+                    </div>
+                </div>
+                <div class="bg-gray-50 rounded-lg shadow-md overflow-hidden">
+                    <img src="https://images.unsplash.com/photo-1546833999-b9f581a1996d?w=400&h=300&fit=crop&q=80" alt="特選ステーキコース" class="h-48 w-full object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-semibold mb-2">特選ステーキコース</h3>
+                        <p class="text-gray-600 mb-4">A5ランク和牛を贅沢に使用</p>
+                        <p class="text-2xl font-bold text-red-600 mb-4">¥12,000</p>
+                        <a href="steak.html" class="w-full block text-center bg-gradient-to-r from-blue-600 to-blue-700 hover:from-blue-700 hover:to-blue-800 text-white font-bold py-3 px-6 rounded-lg transition duration-300 transform hover:scale-105">
+                            詳細を見る →
+                        </a>
+                    </div>
+                </div>
+                <div class="bg-gray-50 rounded-lg shadow-md overflow-hidden">
+                    <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=400&h=300&fit=crop&q=80" alt="シェフおまかせコース" class="h-48 w-full object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-semibold mb-2">シェフおまかせコース</h3>
+                        <p class="text-gray-600 mb-4">その日の最高の食材で創作</p>
+                        <p class="text-2xl font-bold text-red-600 mb-4">¥15,000</p>
+                        <a href="omakase.html" class="w-full block text-center bg-gradient-to-r from-blue-600 to-blue-700 hover:from-blue-700 hover:to-blue-800 text-white font-bold py-3 px-6 rounded-lg transition duration-300 transform hover:scale-105">
+                            詳細を見る →
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 予約セクション -->
+    <section id="reservation" class="py-12 md:py-16 bg-gray-100">
+        <div class="max-w-3xl mx-auto px-4">
+            <h2 class="text-2xl md:text-3xl font-bold text-center mb-8 md:mb-12">ご予約</h2>
+            <form id="reservationForm" class="bg-white rounded-lg shadow-lg p-8">
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                    <div>
+                        <label class="block text-gray-700 font-semibold mb-2">お名前</label>
+                        <input type="text" id="name" required class="w-full px-4 py-2 border rounded-lg focus:outline-none focus:border-blue-500">
+                    </div>
+                    <div>
+                        <label class="block text-gray-700 font-semibold mb-2">電話番号</label>
+                        <input type="tel" id="phone" required class="w-full px-4 py-2 border rounded-lg focus:outline-none focus:border-blue-500">
+                    </div>
+                    <div>
+                        <label class="block text-gray-700 font-semibold mb-2">メールアドレス</label>
+                        <input type="email" id="email" required class="w-full px-4 py-2 border rounded-lg focus:outline-none focus:border-blue-500">
+                    </div>
+                    <div>
+                        <label class="block text-gray-700 font-semibold mb-2">人数</label>
+                        <select id="guests" class="w-full px-4 py-2 border rounded-lg focus:outline-none focus:border-blue-500">
+                            <option>1名</option>
+                            <option>2名</option>
+                            <option>3名</option>
+                            <option>4名</option>
+                            <option>5名</option>
+                            <option>6名以上</option>
+                        </select>
+                    </div>
+                    <div>
+                        <label class="block text-gray-700 font-semibold mb-2">予約日</label>
+                        <input type="date" id="date" required class="w-full px-4 py-2 border rounded-lg focus:outline-none focus:border-blue-500">
+                    </div>
+                    <div>
+                        <label class="block text-gray-700 font-semibold mb-2">時間</label>
+                        <select id="time" class="w-full px-4 py-2 border rounded-lg focus:outline-none focus:border-blue-500">
+                            <option>11:30</option>
+                            <option>12:00</option>
+                            <option>12:30</option>
+                            <option>13:00</option>
+                            <option>17:00</option>
+                            <option>17:30</option>
+                            <option>18:00</option>
+                            <option>18:30</option>
+                            <option>19:00</option>
+                            <option>19:30</option>
+                            <option>20:00</option>
+                        </select>
+                    </div>
+                </div>
+                <div class="mt-6">
+                    <label class="block text-gray-700 font-semibold mb-2">ご要望・アレルギー等</label>
+                    <textarea id="requests" rows="4" class="w-full px-4 py-2 border rounded-lg focus:outline-none focus:border-blue-500"></textarea>
+                </div>
+                <button type="submit" class="mt-8 w-full bg-red-600 hover:bg-red-700 text-white font-bold py-3 rounded-lg transition duration-300">
+                    予約を確定する
+                </button>
+            </form>
+        </div>
+    </section>
+
+    <!-- アクセスセクション -->
+    <section id="access" class="py-12 md:py-16 bg-white">
+        <div class="max-w-7xl mx-auto px-4">
+            <h2 class="text-2xl md:text-3xl font-bold text-center mb-8 md:mb-12">アクセス</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                <div class="mb-8 md:mb-0">
+                    <h3 class="text-lg md:text-xl font-semibold mb-4">店舗情報</h3>
+                    <div class="space-y-3 text-sm md:text-base">
+                        <p class="flex flex-col md:flex-row md:items-start">
+                            <span class="font-semibold md:mr-2">住所:</span>
+                            <span>〒100-0001 東京都千代田区千代田1-1-1</span>
+                        </p>
+                        <p class="flex flex-col md:flex-row md:items-start">
+                            <span class="font-semibold md:mr-2">電話:</span>
+                            <span>03-1234-5678</span>
+                        </p>
+                        <p class="flex flex-col md:flex-row md:items-start">
+                            <span class="font-semibold md:mr-2">営業時間:</span>
+                            <span>ランチ 11:30-14:00 / ディナー 17:00-22:00</span>
+                        </p>
+                        <p class="flex flex-col md:flex-row md:items-start">
+                            <span class="font-semibold md:mr-2">定休日:</span>
+                            <span>月曜日</span>
+                        </p>
+                    </div>
+                </div>
+                <div class="h-64 rounded-lg overflow-hidden">
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3240.8280303952534!2d139.76518631525823!3d35.68124053757934!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x60188bfbd89f700b%3A0x277c49ba34ed38!2z55qH5bGF!5e0!3m2!1sja!2sjp!4v1635300000000!5m2!1sja!2sjp" width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- フッター -->
+    <footer class="bg-gray-800 text-white py-8">
+        <div class="max-w-7xl mx-auto px-4 text-center">
+            <p>&copy; 2024 美食の館. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- 予約確認モーダル -->
+    <div id="confirmationModal" class="hidden fixed inset-0 bg-black bg-opacity-50 flex items-center justify-center">
+        <div class="bg-white rounded-lg p-8 max-w-md w-full mx-4">
+            <h3 class="text-2xl font-bold mb-4">予約が完了しました</h3>
+            <div id="confirmationDetails" class="space-y-2 mb-6"></div>
+            <button onclick="closeModal()" class="w-full bg-blue-600 hover:bg-blue-700 text-white font-bold py-2 rounded-lg">
+                閉じる
+            </button>
+        </div>
+    </div>
+
+    <script>
+        function scrollToReservation() {
+            document.getElementById('reservation').scrollIntoView({ behavior: 'smooth' });
+        }
+
+        document.getElementById('reservationForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            const formData = {
+                name: document.getElementById('name').value,
+                phone: document.getElementById('phone').value,
+                email: document.getElementById('email').value,
+                guests: document.getElementById('guests').value,
+                date: document.getElementById('date').value,
+                time: document.getElementById('time').value,
+                requests: document.getElementById('requests').value
+            };
+
+            const details = `
+                <p><strong>お名前:</strong> ${formData.name}</p>
+                <p><strong>電話番号:</strong> ${formData.phone}</p>
+                <p><strong>メール:</strong> ${formData.email}</p>
+                <p><strong>人数:</strong> ${formData.guests}</p>
+                <p><strong>予約日:</strong> ${formData.date}</p>
+                <p><strong>時間:</strong> ${formData.time}</p>
+                ${formData.requests ? `<p><strong>ご要望:</strong> ${formData.requests}</p>` : ''}
+            `;
+
+            document.getElementById('confirmationDetails').innerHTML = details;
+            document.getElementById('confirmationModal').classList.remove('hidden');
+            
+            document.getElementById('reservationForm').reset();
+        });
+
+        function closeModal() {
+            document.getElementById('confirmationModal').classList.add('hidden');
+        }
+
+        // 日付の最小値を今日に設定
+        document.getElementById('date').min = new Date().toISOString().split('T')[0];
+    </script>
+</body>
+</html>

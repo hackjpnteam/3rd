@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>シェフおまかせコース - 美食の館</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-50">
+    <!-- ナビゲーション -->
+    <nav class="bg-white shadow-lg sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-2 sm:px-4">
+            <div class="flex justify-between items-center py-3 md:py-4">
+                <div class="flex items-center">
+                    <a href="index.html" class="text-base sm:text-xl md:text-2xl font-bold text-gray-800">美食の館</a>
+                </div>
+                <!-- メニュー（アイコンボタン） -->
+                <div class="flex space-x-4 md:space-x-6">
+                    <a href="index.html" class="flex items-center text-gray-700 hover:text-blue-600 transition-colors p-2 rounded-lg hover:bg-gray-100">
+                        <svg class="w-5 h-5 md:w-6 md:h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-6 0a1 1 0 001-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 001 1m-6 0h6"></path>
+                        </svg>
+                        <span class="hidden md:block ml-2">ホーム</span>
+                    </a>
+                    <a href="index.html#menu" class="flex items-center text-gray-700 hover:text-blue-600 transition-colors p-2 rounded-lg hover:bg-gray-100">
+                        <svg class="w-5 h-5 md:w-6 md:h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253"></path>
+                        </svg>
+                        <span class="hidden md:block ml-2">メニュー</span>
+                    </a>
+                    <a href="index.html#reservation" class="flex items-center text-gray-700 hover:text-blue-600 transition-colors p-2 rounded-lg hover:bg-gray-100">
+                        <svg class="w-5 h-5 md:w-6 md:h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"></path>
+                        </svg>
+                        <span class="hidden md:block ml-2">予約</span>
+                    </a>
+                    <a href="index.html#access" class="flex items-center text-gray-700 hover:text-blue-600 transition-colors p-2 rounded-lg hover:bg-gray-100">
+                        <svg class="w-5 h-5 md:w-6 md:h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"></path>
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"></path>
+                        </svg>
+                        <span class="hidden md:block ml-2">アクセス</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- ヒーローセクション -->
+    <section class="relative h-64 bg-cover bg-center" style="background-image: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)), url('https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=1600&h=400&fit=crop&q=80');">
+        <div class="absolute inset-0 flex items-center justify-center">
+            <div class="text-center text-white">
+                <h1 class="text-4xl font-bold mb-4">シェフおまかせコース</h1>
+                <p class="text-xl">その日最高の食材で織りなす創作料理</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- コース詳細 -->
+    <section class="py-16 bg-white">
+        <div class="max-w-4xl mx-auto px-4">
+            <div class="mb-12">
+                <h2 class="text-3xl font-bold mb-6">コースの特徴</h2>
+                <p class="text-lg text-gray-700 leading-relaxed">
+                    シェフが毎朝市場で厳選した最高の食材を使用し、
+                    その日限りの特別なコースをご提供いたします。
+                    和食の伝統技法をベースに、フレンチやイタリアンの要素を取り入れた
+                    革新的な創作料理をお楽しみください。
+                    一皿一皿に込められた物語と共に、忘れられない美食体験をお約束します。
+                </p>
+            </div>
+
+            <!-- シェフ紹介 -->
+            <div class="bg-purple-50 rounded-lg p-8 mb-12">
+                <h2 class="text-2xl font-bold mb-6">総料理長からのメッセージ</h2>
+                <div class="flex flex-col md:flex-row gap-8">
+                    <div class="md:w-1/3">
+                        <img src="https://images.unsplash.com/photo-1559339352-11d035aa65de?w=300&h=400&fit=crop&q=80" alt="シェフ" class="h-64 w-full object-cover rounded-lg">
+                    </div>
+                    <div class="md:w-2/3">
+                        <p class="text-gray-700 leading-relaxed mb-4">
+                            「食材との対話を大切にし、その日の最高の状態でお客様にご提供することが私の使命です。
+                            市場で出会った素晴らしい食材たちが、どのような料理になりたがっているか、
+                            それを感じ取り、形にすることを心がけています。」
+                        </p>
+                        <p class="font-semibold">総料理長 山田太郎</p>
+                        <p class="text-sm text-gray-600 mt-2">
+                            京都の老舗料亭で修行後、パリの三つ星レストランで研鑽を積む。
+                            2015年より当店総料理長就任。
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- コース構成例 -->
+            <div class="mb-12">
+                <h2 class="text-3xl font-bold mb-8">コース構成例</h2>
+                <p class="text-gray-700 mb-6">
+                    ※メニューは仕入れ状況により日々変わります。以下は一例です。
+                </p>
+                <div class="space-y-6">
+                    <div class="border-l-4 border-purple-600 pl-6">
+                        <h3 class="text-xl font-semibold mb-2">アミューズ</h3>
+                        <p class="text-gray-700">本日の一口前菜 3種</p>
+                    </div>
+                    <div class="border-l-4 border-purple-600 pl-6">
+                        <h3 class="text-xl font-semibold mb-2">前菜</h3>
+                        <p class="text-gray-700">旬の野菜と魚介のモザイク仕立て</p>
+                    </div>
+                    <div class="border-l-4 border-purple-600 pl-6">
+                        <h3 class="text-xl font-semibold mb-2">スープ</h3>
+                        <p class="text-gray-700">季節野菜の温製スープ トリュフの香り</p>
+                    </div>
+                    <div class="border-l-4 border-purple-600 pl-6">
+                        <h3 class="text-xl font-semibold mb-2">お造り</h3>
+                        <p class="text-gray-700">本日の鮮魚 シェフスタイル</p>
+                    </div>
+                    <div class="border-l-4 border-purple-600 pl-6">
+                        <h3 class="text-xl font-semibold mb-2">温製前菜</h3>
+                        <p class="text-gray-700">フォアグラと季節のフルーツ</p>
+                    </div>
+                    <div class="border-l-4 border-purple-600 pl-6">
+                        <h3 class="text-xl font-semibold mb-2">魚料理</h3>
+                        <p class="text-gray-700">本日の鮮魚料理 和風ブイヤベース仕立て</p>
+                    </div>
+                    <div class="border-l-4 border-purple-600 pl-6">
+                        <h3 class="text-xl font-semibold mb-2">肉料理</h3>
+                        <p class="text-gray-700">和牛または鴨肉の創作料理</p>
+                    </div>
+                    <div class="border-l-4 border-purple-600 pl-6">
+                        <h3 class="text-xl font-semibold mb-2">〆のお食事</h3>
+                        <p class="text-gray-700">特製リゾット または 季節の炊き込みご飯</p>
+                    </div>
+                    <div class="border-l-4 border-purple-600 pl-6">
+                        <h3 class="text-xl font-semibold mb-2">デザート</h3>
+                        <p class="text-gray-700">季節のデザート2種とプティフール</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 特別なサービス -->
+            <div class="bg-gray-50 rounded-lg p-8 mb-12">
+                <h2 class="text-2xl font-bold mb-6">特別なサービス</h2>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                    <div class="bg-white p-6 rounded-lg">
+                        <h3 class="text-lg font-semibold mb-3">料理説明</h3>
+                        <p class="text-gray-700">各料理提供時にシェフまたはソムリエが食材や調理法について詳しくご説明</p>
+                    </div>
+                    <div class="bg-white p-6 rounded-lg">
+                        <h3 class="text-lg font-semibold mb-3">ワインペアリング</h3>
+                        <p class="text-gray-700">ソムリエが各料理に最適なワインをセレクト（オプション）</p>
+                    </div>
+                    <div class="bg-white p-6 rounded-lg">
+                        <h3 class="text-lg font-semibold mb-3">アレルギー対応</h3>
+                        <p class="text-gray-700">事前にお申し出いただければ完全対応可能</p>
+                    </div>
+                    <div class="bg-white p-6 rounded-lg">
+                        <h3 class="text-lg font-semibold mb-3">記念日サービス</h3>
+                        <p class="text-gray-700">誕生日や記念日には特製デザートプレートをご用意</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 料金・詳細情報 -->
+            <div class="bg-purple-50 rounded-lg p-8 mb-12">
+                <h2 class="text-2xl font-bold mb-6">コース詳細</h2>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                    <div>
+                        <p class="text-gray-700 mb-3">
+                            <span class="font-semibold">料金：</span>
+                            <span class="text-2xl text-red-600 font-bold">¥15,000</span>
+                            <span class="text-sm">（税込）</span>
+                        </p>
+                        <p class="text-gray-700 mb-3">
+                            <span class="font-semibold">所要時間：</span>約3時間
+                        </p>
+                        <p class="text-gray-700 mb-3">
+                            <span class="font-semibold">品数：</span>9〜11品
+                        </p>
+                    </div>
+                    <div>
+                        <p class="text-gray-700 mb-3">
+                            <span class="font-semibold">予約：</span>3日前までに要予約
+                        </p>
+                        <p class="text-gray-700 mb-3">
+                            <span class="font-semibold">ワインペアリング：</span>+¥8,000
+                        </p>
+                        <p class="text-gray-700 mb-3">
+                            <span class="font-semibold">最少人数：</span>2名様より
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- ギャラリー -->
+            <div class="mb-12">
+                <h2 class="text-3xl font-bold mb-8">料理ギャラリー</h2>
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+                    <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=400&h=300&fit=crop&q=80" alt="コース料理" class="h-48 w-full object-cover rounded-lg">
+                    <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=400&h=300&fit=crop&q=80" alt="コース料理" class="h-48 w-full object-cover rounded-lg">
+                    <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=400&h=300&fit=crop&q=80" alt="コース料理" class="h-48 w-full object-cover rounded-lg">
+                    <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=400&h=300&fit=crop&q=80" alt="コース料理" class="h-48 w-full object-cover rounded-lg">
+                    <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=400&h=300&fit=crop&q=80" alt="コース料理" class="h-48 w-full object-cover rounded-lg">
+                    <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=400&h=300&fit=crop&q=80" alt="コース料理" class="h-48 w-full object-cover rounded-lg">
+                </div>
+            </div>
+
+            <!-- 予約ボタン -->
+            <div class="text-center">
+                <a href="index.html#reservation" class="inline-block bg-red-600 hover:bg-red-700 text-white font-bold py-4 px-12 rounded-full text-lg transition duration-300">
+                    このコースを予約する
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- フッター -->
+    <footer class="bg-gray-800 text-white py-8">
+        <div class="max-w-7xl mx-auto px-4 text-center">
+            <p>&copy; 2024 美食の館. All rights reserved.</p>
+        </div>
+    </footer>
+</body>
+</html>
